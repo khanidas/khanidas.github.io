@@ -1,7 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://khanidas.github.io/</loc></url>
-  <url><loc>https://khanidas.github.io/en/</loc></url>
-  <url><loc>https://khanidas.github.io/de/</loc></url>
-  <url><loc>https://khanidas.github.io/az/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url><loc>https://khanidas.github.io/</loc>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphZLMIKralj4v_-TPJ2D3CeXknnLD8Pcn00aI5dhI_5pKOIpGu4CYZqcgY8If3jirJfmivFDpznghFXCDPeIVgy4KeyI1pdw=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphZyLVHh4Sg4rGENu30gdtcQERJC1FjHLtmxSpwxoJWvWcqVKJfvGQLXZkvRLKekr9YRChZxgm6VW21L86LqTKjhwTdvtg=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphYot9pnehNLo6CgABW3sFu4Z5p_uVjrQxan-4tIxTsWtbobl-PwhRrWxqzk8MaQvc5BqC2c05kB0lGe26P833CduaYjbA=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphbUJfHTEazlMtv14eXF7368LTy4y5HKYzKZlKnpSCfO5CC1g7Hdxlpi5dAXxIEtR_CxgNDnNRFZ0E_HXsuHEOziaP3bFg=w526-h296-rw</image:loc></image:image>
+</url>
+<url><loc>https://khanidas.github.io/en/</loc>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphZLMIKralj4v_-TPJ2D3CeXknnLD8Pcn00aI5dhI_5pKOIpGu4CYZqcgY8If3jirJfmivFDpznghFXCDPeIVgy4KeyI1pdw=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphZyLVHh4Sg4rGENu30gdtcQERJC1FjHLtmxSpwxoJWvWcqVKJfvGQLXZkvRLKekr9YRChZxgm6VW21L86LqTKjhwTdvtg=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphYot9pnehNLo6CgABW3sFu4Z5p_uVjrQxan-4tIxTsWtbobl-PwhRrWxqzk8MaQvc5BqC2c05kB0lGe26P833CduaYjbA=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphbUJfHTEazlMtv14eXF7368LTy4y5HKYzKZlKnpSCfO5CC1g7Hdxlpi5dAXxIEtR_CxgNDnNRFZ0E_HXsuHEOziaP3bFg=w526-h296-rw</image:loc></image:image>
+</url>
+<url><loc>https://khanidas.github.io/de/</loc>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphZLMIKralj4v_-TPJ2D3CeXknnLD8Pcn00aI5dhI_5pKOIpGu4CYZqcgY8If3jirJfmivFDpznghFXCDPeIVgy4KeyI1pdw=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphZyLVHh4Sg4rGENu30gdtcQERJC1FjHLtmxSpwxoJWvWcqVKJfvGQLXZkvRLKekr9YRChZxgm6VW21L86LqTKjhwTdvtg=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphYot9pnehNLo6CgABW3sFu4Z5p_uVjrQxan-4tIxTsWtbobl-PwhRrWxqzk8MaQvc5BqC2c05kB0lGe26P833CduaYjbA=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphbUJfHTEazlMtv14eXF7368LTy4y5HKYzKZlKnpSCfO5CC1g7Hdxlpi5dAXxIEtR_CxgNDnNRFZ0E_HXsuHEOziaP3bFg=w526-h296-rw</image:loc></image:image>
+</url>
+<url><loc>https://khanidas.github.io/az/</loc>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphZLMIKralj4v_-TPJ2D3CeXknnLD8Pcn00aI5dhI_5pKOIpGu4CYZqcgY8If3jirJfmivFDpznghFXCDPeIVgy4KeyI1pdw=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphZyLVHh4Sg4rGENu30gdtcQERJC1FjHLtmxSpwxoJWvWcqVKJfvGQLXZkvRLKekr9YRChZxgm6VW21L86LqTKjhwTdvtg=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphYot9pnehNLo6CgABW3sFu4Z5p_uVjrQxan-4tIxTsWtbobl-PwhRrWxqzk8MaQvc5BqC2c05kB0lGe26P833CduaYjbA=w526-h296-rw</image:loc></image:image>
+<image:image><image:loc>https://play-lh.googleusercontent.com/pcsb/AEecphbUJfHTEazlMtv14eXF7368LTy4y5HKYzKZlKnpSCfO5CC1g7Hdxlpi5dAXxIEtR_CxgNDnNRFZ0E_HXsuHEOziaP3bFg=w526-h296-rw</image:loc></image:image>
+</url>
+<url><loc>https://khanidas.github.io/rehber.html</loc>
+<video:video><video:thumbnail_loc>https://i.ytimg.com/vi/xkr-shWppp4/hqdefault.jpg</video:thumbnail_loc><video:title>Hamamböceği Tam Gaz Lülülülü | Fragman ve oyun rehberi</video:title><video:description>İstanbul’da terlik sörfü, kanatlarla uçuş ve F-16 çağırma. Fragmanı izle, ilk koşunda hangi güçlendirmeyi seçeceğini öğren.</video:description><video:player_loc>https://www.youtube.com/embed/xkr-shWppp4</video:player_loc><video:duration>41</video:duration></video:video>
+</url>
+<url><loc>https://khanidas.github.io/en/guide.html</loc>
+<video:video><video:thumbnail_loc>https://i.ytimg.com/vi/xkr-shWppp4/hqdefault.jpg</video:thumbnail_loc><video:title>Cockroach Run: Istanbul | Trailer and gameplay guide</video:title><video:description>Watch a cockroach surf through Istanbul, then learn how to call in the F-16 and when to pick a shield over a seed magnet.</video:description><video:player_loc>https://www.youtube.com/embed/xkr-shWppp4</video:player_loc><video:duration>41</video:duration></video:video>
+</url>
+<url><loc>https://khanidas.github.io/de/spieltipps.html</loc>
+<video:video><video:thumbnail_loc>https://i.ytimg.com/vi/xkr-shWppp4/hqdefault.jpg</video:thumbnail_loc><video:title>Kakerlake auf der Flucht | Trailer und Spieltipps</video:title><video:description>Sieh dir den Lauf durch Istanbul an. Erfahre, wie du die F-16 rufst und wann sich Magnet oder Schutzschild lohnen.</video:description><video:player_loc>https://www.youtube.com/embed/xkr-shWppp4</video:player_loc><video:duration>41</video:duration></video:video>
+</url>
+<url><loc>https://khanidas.github.io/az/beledci.html</loc>
+<video:video><video:thumbnail_loc>https://i.ytimg.com/vi/xkr-shWppp4/hqdefault.jpg</video:thumbnail_loc><video:title>Tarakan İstanbulda qaçır | Treyler və oyun bələdçisi</video:title><video:description>İstanbulda başmaq üstündə sürüşən tarakana bax. F-16 çağırmağı, maqnitlə nəzər muncuğu arasında seçim etməyi öyrən.</video:description><video:player_loc>https://www.youtube.com/embed/xkr-shWppp4</video:player_loc><video:duration>41</video:duration></video:video>
+</url>
 </urlset>
